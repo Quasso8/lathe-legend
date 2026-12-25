@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#1a110c" />
+  <title>Lathe Legend: Wood Turning Tycoon</title>
+  <link rel="preload" href="fonts/fredoka-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/fredoka-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/fredoka-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="modulepreload" href="js/game.js" />
+  <!-- CrazyGames SDK v3 (the game also runs without it). Async: it no longer blocks the page;
+       js/sdk.js waits for it while the 3D scene is being built. -->
+  <script async id="cgsdk" src="https://sdk.crazygames.com/crazygames-sdk-v3.js" onload="this.dataset.done=1" onerror="this.dataset.done=1"></script>
+  <!-- the workshop around the lathe: on its way before the scripts run (js/room.js picks it up), so the
+       start hardly waits for it; low priority: the scripts come first -->
+  <script>
+    window.early = (f) => fetch('models/' + f, { priority: 'low' }).then((r) => (r.ok ? r.arrayBuffer() : null)).catch(() => null);
+    window.roomFile = early('room.bin');
+    window.hallFile = early('room-far.bin'); // side walls, roof
+    window.setsFile = early('moebel.bin'); // shelves
+  </script>
+</head>
+<body>
+  <canvas id="c"></canvas>
+
+  <div id="hud">
+    <div id="top">
+      <div id="stats" class="panel">
+        <div class="coins" id="coinBox"><span class="ico coin-ico" id="coinIco"></span><span id="coinText">0</span></div>
+        <div class="lvl" id="lvlRow">
+          <div class="lvl-badge" id="lvlBadge"><span class="lvl-word" id="lvlWord">Level</span><span id="lvlNum">1</span></div>
+          <div class="xpbar"><div id="xpFill"></div><span id="xpText"></span></div>
+        </div>
+      </div>
+
+      <div id="order" class="panel">
+        <div class="order-ico" id="orderIcon"></div>
+        <div class="order-info">
+          <div class="order-title"><span id="orderShape">–</span><span class="dot">·</span><span id="orderWood">–</span></div>
+          <div class="order-value"><span class="ico coin-ico s" id="orderCoin"></span><span id="orderValue">0</span><span id="orderMult"></span></div>
+          <span id="pieceNo"></span>
+          <div class="bar prog"><div id="progFill"></div><span id="progText">0%</span></div>
+          <div class="bar fever" id="feverBar"><div id="feverFill"></div><span class="ico flame" id="feverIco"></span></div>
+        </div>
+      </div>
+
+      <div id="menu">
+        <button class="icon-btn hidden" id="btnBench" aria-label="Workshop"></button>
+        <button class="icon-btn" id="btnCollection" aria-label="Collection"></button>
+        <button class="icon-btn" id="btnSettings" aria-label="Settings"></button>
+      </div>
+    </div>
+
+    <div id="goal" class="panel hidden" role="button" tabindex="0">
+      <div class="goal-ico" id="goalIco"></div>
+      <div class="goal-body">
+        <div class="goal-head" id="goalHead"></div>
+        <div class="goal-num" id="goalProg"></div>
+      </div>
+      <button class="goal-btn" id="goalBtn"></button>
+    </div>
+
+    <div id="stations" class="hidden"></div>
+
+    <div id="bottom">
+      <div id="upgrades"></div>
+    </div>
+
+    <div id="pointer"><span class="ptr-ring"></span><span class="ico" id="pointerHand"></span></div>
+
+    <div id="hint"><span class="hint-trail"></span><span class="ico hand" id="hintHand"></span></div>
+    <div id="msgs"><div id="banner"></div><div id="toast"></div></div>
+    <div id="feverGlow"></div>
+    <div id="fx"></div>
+  </div>
+
+  <div id="modal" class="hidden">
+    <div class="modal-card" id="modalCard">
+      <button class="modal-x" id="modalClose" aria-label="Close"></button>
+      <div class="modal-head"><h2 id="modalTitle"></h2><div class="shop-tabs" id="shopTabs"></div><p id="modalSub"></p></div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <div class="logo-piece"></div>
+      </div>
+      <div class="loader-title">Lathe Legend</div>
+      <div class="loader-sub">Wood Turning Tycoon</div>
+      <div class="loader-bar"><div id="loaderFill"></div></div>
+    </div>
+  </div>
+
+  <noscript>Bitte JavaScript aktivieren. / Please enable JavaScript.</noscript>
+  <script type="module" src="js/game.js"></script>
+</body>
+</html>
