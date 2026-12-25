@@ -14,6 +14,9 @@
   <!-- CrazyGames SDK v3 (the game also runs without it). Async: it no longer blocks the page;
        js/sdk.js waits for it while the 3D scene is being built. -->
   <script async id="cgsdk" src="https://sdk.crazygames.com/crazygames-sdk-v3.js" onload="this.dataset.done=1" onerror="this.dataset.done=1"></script>
+  <!-- the workshop around the lathe: on its way before the scripts run (js/room.js picks it up), so the
+       start hardly waits for it; low priority: the scripts come first -->
+  <script>window.roomFile = fetch('models/room.bin', { priority: 'low' }).then((r) => (r.ok ? r.arrayBuffer() : null)).catch(() => null);</script>
 </head>
 <body>
   <canvas id="c"></canvas>
