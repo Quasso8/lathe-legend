@@ -147,6 +147,7 @@
   "sh_stock": "仓库：{a} → {b}根",
   "sh_stock_max": "仓库：{a}根",
   "cust_intro": "能帮我做{n}个工具手柄吗？",
+  "cust_more": "能帮我做{n}件作品吗？",
   "vn_new_d": "每件+{n}%",
   "new_product": "新产品：{n}",
   "power_tier": "功率等级{n}",

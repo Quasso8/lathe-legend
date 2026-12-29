@@ -147,6 +147,7 @@
   "sh_stock": "Gudang: {a} → {b} batang",
   "sh_stock_max": "Gudang: {a} batang",
   "cust_intro": "Bisa buatkan {n} gagang perkakas?",
+  "cust_more": "Bisa buatkan {n} benda?",
   "vn_new_d": "+{n}% per benda",
   "new_product": "Produk baru: {n}",
   "power_tier": "Tenaga level {n}",

@@ -147,6 +147,7 @@
   "sh_stock": "Almacén: {a} → {b} troncos",
   "sh_stock_max": "Almacén: {a} troncos",
   "cust_intro": "¿Me haces {n} mangos de herramienta?",
+  "cust_more": "¿Me haces {n} piezas?",
   "vn_new_d": "+{n} % por pieza",
   "new_product": "Nuevo producto: {n}",
   "power_tier": "Potencia nivel {n}",

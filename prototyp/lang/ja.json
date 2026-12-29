@@ -147,6 +147,7 @@
   "sh_stock": "倉庫：{a} → {b}本",
   "sh_stock_max": "倉庫：{a}本",
   "cust_intro": "工具の柄を{n}本作ってくれる？",
+  "cust_more": "作品を{n}個作ってくれる？",
   "vn_new_d": "1個あたり+{n}%",
   "new_product": "新しい製品：{n}",
   "power_tier": "パワーレベル{n}",

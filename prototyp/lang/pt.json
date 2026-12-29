@@ -147,6 +147,7 @@
   "sh_stock": "Estoque: {a} → {b} toras",
   "sh_stock_max": "Estoque: {a} toras",
   "cust_intro": "Faz {n} cabos de ferramenta para mim?",
+  "cust_more": "Faz {n} peças para mim?",
   "vn_new_d": "+{n}% por peça",
   "new_product": "Novo produto: {n}",
   "power_tier": "Potência nível {n}",

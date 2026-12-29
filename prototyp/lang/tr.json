@@ -147,6 +147,7 @@
   "sh_stock": "Depo: {a} → {b} kütük",
   "sh_stock_max": "Depo: {a} kütük",
   "cust_intro": "Bana {n} alet sapı yapar mısın?",
+  "cust_more": "Bana {n} parça yapar mısın?",
   "vn_new_d": "Parça başına +%{n}",
   "new_product": "Yeni ürün: {n}",
   "power_tier": "Güç seviyesi {n}",

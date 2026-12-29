@@ -147,6 +147,7 @@
   "sh_stock": "Magazyn: {a} → {b} kłód",
   "sh_stock_max": "Magazyn: {a} kłód",
   "cust_intro": "Zrobisz mi {n} trzonków do narzędzi?",
+  "cust_more": "Zrobisz mi {n} sztuk?",
   "vn_new_d": "+{n}% za sztukę",
   "new_product": "Nowy produkt: {n}",
   "power_tier": "Poziom mocy {n}",

@@ -147,6 +147,7 @@
   "sh_stock": "Sklad: {a} → {b} polen",
   "sh_stock_max": "Sklad: {a} polen",
   "cust_intro": "Vyrobíš mi {n} rukojetí na nářadí?",
+  "cust_more": "Vyrobíš mi {n} kusů?",
   "vn_new_d": "+{n} % za kus",
   "new_product": "Nový výrobek: {n}",
   "power_tier": "Výkon {n}. stupně",

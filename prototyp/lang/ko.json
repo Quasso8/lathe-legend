@@ -147,6 +147,7 @@
   "sh_stock": "창고: 통나무 {a} → {b}개",
   "sh_stock_max": "창고: 통나무 {a}개",
   "cust_intro": "공구 손잡이 {n}개 만들어 줄래요?",
+  "cust_more": "작품 {n}개 만들어 줄래요?",
   "vn_new_d": "작품당 +{n}%",
   "new_product": "새 제품: {n}",
   "power_tier": "출력 레벨 {n}",
