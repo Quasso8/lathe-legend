@@ -159,7 +159,7 @@
   "how_1": "Haz {n} piezas",
   "how_2": "Entrega → certificados de maestro",
   "how_3": "Gástalos en mejoras para siempre",
-  "how_tip": "Consejo: cada madera nueva suma certificados, incluso con el montón vacío (+{n} por madera). Toca − para recuperar certificados cuando quieras.",
+  "how_tip": "Consejo: cada madera nueva suma certificados. Toca − para recuperar certificados cuando quieras.",
   "dlv_tip": "Gasta los certificados en mejoras: se quedan para siempre. Toca − para recuperarlos y repartirlos de otra forma.",
   "cust_thanks": [
    "¡Gracias!",

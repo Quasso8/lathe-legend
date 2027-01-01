@@ -159,7 +159,7 @@
   "how_1": "{n} parça üret",
   "how_2": "Teslim et → ustalık belgeleri",
   "how_3": "Onları kalıcı güçlere harca",
-  "how_tip": "İpucu: her yeni ağaç, yığın boşken bile belge ekler (ağaç başına +{n}). Belgeleri geri almak için istediğin zaman − düğmesine dokun.",
+  "how_tip": "İpucu: her yeni ağaç belge ekler. Belgeleri geri almak için istediğin zaman − düğmesine dokun.",
   "dlv_tip": "Belgeleri kalıcı güçlere harca; sonsuza dek kalırlar. Geri alıp başka türlü harcamak için − düğmesine dokun.",
   "cust_thanks": [
    "Teşekkürler!",

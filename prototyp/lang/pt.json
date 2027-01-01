@@ -159,7 +159,7 @@
   "how_1": "Faça {n} peças",
   "how_2": "Entregue → certificados de mestre",
   "how_3": "Gaste em bônus que ficam para sempre",
-  "how_tip": "Dica: cada madeira nova dá mais certificados, mesmo com a pilha vazia (+{n} por madeira). Toque em − para recuperar certificados quando quiser.",
+  "how_tip": "Dica: cada madeira nova dá mais certificados. Toque em − para recuperar certificados quando quiser.",
   "dlv_tip": "Gaste os certificados em bônus: eles ficam para sempre. Toque em − para recuperá-los e distribuir de outro jeito.",
   "cust_thanks": [
    "Obrigado!",
